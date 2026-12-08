@@ -51,7 +51,21 @@ SortBy              = "default"
 ## Comments
 [comments]
     enabled  = true
-    provider = "disqus"
+    provider = "giscus"
+
+    [comments.giscus]
+        repo             = "zjk23310/zjk23310.github.io"
+        repoID           = "R_kgDOWI-mdA"
+        category         = "General"
+        categoryID       = "DIC_kwDOWI-mdM4DM9uj"
+        mapping          = "pathname"
+        strict           = 0
+        reactionsEnabled = 1
+        emitMetadata     = 0
+        inputPosition    = "bottom"
+        lightTheme       = "light"
+        darkTheme        = "dark_dimmed"
+        lang             = "zh-CN"
 
     # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
     # Copy the configurations you need from there and paste it here.
